@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — DANGEL EV Charging</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get a Quote</a>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <section class="product-hero section-pad">
+    <div class="container">
+      <div class="product-cat">Get in Touch</div>
+      <h1>Contact Us</h1>
+      <p class="lead">Whether you're a distributor, installer, or operator — let's discuss how Dangel can support your EV charging business.</p>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <div class="info-item">
+            <div class="icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>info@dangel-tech.com</p>
+              <p>sales@dangel-tech.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon">📱</div>
+            <div>
+              <h4>WhatsApp / Phone</h4>
+              <p>+86 189 8876 4757</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon">💬</div>
+            <div>
+              <h4>WeChat</h4>
+              <p>Available on request</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon">📍</div>
+            <div>
+              <h4>Factory Address</h4>
+              <p>Shenzhen, Guangdong, China</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon">🕐</div>
+            <div>
+              <h4>Response Time</h4>
+              <p>Within 24 hours on business days</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send an Inquiry</h3>
+          <form>
+            <div class="form-group">
+              <label>Company Name *</label>
+              <input type="text" name="company" placeholder="Your company name" required>
+            </div>
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" name="email" placeholder="business email" required>
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp</label>
+              <input type="text" name="phone" placeholder="+1 234 567 8900">
+            </div>
+            <div class="form-group">
+              <label>Country / Region *</label>
+              <input type="text" name="country" placeholder="Where are you based?" required>
+            </div>
+            <div class="form-group">
+              <label>Business Type *</label>
+              <select name="business" required>
+                <option value="">Select your business type</option>
+                <option value="distributor">Distributor / Reseller</option>
+                <option value="installer">Installer / Contractor</option>
+                <option value="operator">Charge Point Operator</option>
+                <option value="fleet">Fleet Operator</option>
+                <option value="oem">OEM / White-Label</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Interested Products</label>
+              <select name="products">
+                <option value="">Select products of interest</option>
+                <option value="ac-7kw">AC 7kW (HH-IVAC-7kW)</option>
+                <option value="dc-20-40kw">DC 20-40kW (HH-IVDC-20/30/40kW)</option>
+                <option value="dc-80-240kw">DC 80-240kW (HH-IVDC-80/120/240kW)</option>
+                <option value="all">All Products</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Quantity Needed</label>
+              <input type="text" name="quantity" placeholder="e.g. 10 units, 100 units">
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea name="message" placeholder="Tell us about your project, target markets, or any questions you have..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;cursor:pointer;">Send Inquiry →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+          <p>Industrial-Grade EV Charging Solutions<br>Shenzhen, China</p>
+        </div>
+        <div class="footer-links">
+          <h4>Products</h4>
+          <a href="products/ac-7kw.html">AC 7kW Charger</a>
+          <a href="products/dc-20-40kw.html">DC 20-40kW Charger</a>
+          <a href="products/dc-80-240kw.html">DC 80-240kW Charger</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <p>Email: info@dangel-tech.com</p>
+          <p>WhatsApp: +86 189 8876 4757</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Shenzhen Dangel Technology Limited Company. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

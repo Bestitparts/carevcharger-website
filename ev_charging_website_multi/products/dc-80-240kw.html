@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC 80-240kW High-Power Charger — HH-IVDC Series | DANGEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../products.html">Products</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <a href="../contact.html" class="nav-cta">Get a Quote</a>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../index.html">Home</a>
+    <a href="../products.html">Products</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+  </div>
+
+  <!-- PRODUCT HERO -->
+  <section class="product-hero section-pad">
+    <div class="container">
+      <div class="product-cat">High-Power DC Charger — European Standard</div>
+      <h1>HH-IVDC-80/120/240kW</h1>
+      <p class="lead">Ultra-fast DC charging stations built for highway rest stops, large commercial charging networks, and fleet operations. Dual-gun configuration serves two vehicles simultaneously.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="../contact.html" class="btn-primary">Request a Quote</a>
+        <a href="../products.html" class="btn-outline">← Back to Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODEL TABS -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Choose Your Power</h2>
+      <div class="model-tabs">
+        <div class="model-tab active" onclick="switchModel('80kw')">80kW</div>
+        <div class="model-tab" onclick="switchModel('120kw')">120kW</div>
+        <div class="model-tab" onclick="switchModel('240kw')">240kW</div>
+      </div>
+
+      <!-- 80kW -->
+      <div id="80kw" class="model-content">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-80kW/1000V-2T</td></tr>
+          <tr><th>Type</th><td>DC Dual-Gun</td></tr>
+          <tr><th>Power Output</th><td>80kW (40kW per gun)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>133A per gun</td></tr>
+          <tr><th>Output Interface</th><td>European Standard 9-Pin Dual Gun</td></tr>
+          <tr><th>Display</th><td>7-inch Touchscreen (800×480)</td></tr>
+          <tr><th>Communication</th><td>4G (standard) / OCPP 1.6</td></tr>
+          <tr><th>Cable Length</th><td>5m per gun (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>750×600×220mm</td></tr>
+          <tr><th>Weight</th><td>≤90kg</td></tr>
+        </table>
+      </div>
+
+      <!-- 120kW -->
+      <div id="120kw" class="model-content" style="display:none;">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-120kW/1000V-2T</td></tr>
+          <tr><th>Type</th><td>DC Dual-Gun</td></tr>
+          <tr><th>Power Output</th><td>120kW (60kW per gun)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>200A per gun</td></tr>
+          <tr><th>Output Interface</th><td>European Standard 9-Pin Dual Gun</td></tr>
+          <tr><th>Display</th><td>7-inch Touchscreen (800×480)</td></tr>
+          <tr><th>Communication</th><td>4G (standard) / OCPP 1.6</td></tr>
+          <tr><th>Cable Length</th><td>5m per gun (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>850×650×250mm</td></tr>
+          <tr><th>Weight</th><td>≤120kg</td></tr>
+        </table>
+      </div>
+
+      <!-- 240kW -->
+      <div id="240kw" class="model-content" style="display:none;">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-240kW/1000V-2T</td></tr>
+          <tr><th>Type</th><td>DC Dual-Gun</td></tr>
+          <tr><th>Power Output</th><td>240kW (120kW per gun)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>400A per gun</td></tr>
+          <tr><th>Output Interface</th><td>European Standard 9-Pin Dual Gun</td></tr>
+          <tr><th>Display</th><td>10-inch Touchscreen (1024×768)</td></tr>
+          <tr><th>Communication</th><td>4G (standard) / OCPP 1.6 / Ethernet</td></tr>
+          <tr><th>Cable Length</th><td>5m per gun (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>1000×750×300mm</td></tr>
+          <tr><th>Weight</th><td>≤180kg</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section-pad">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Key Features</h2>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feat-icon">⚡</div>
+          <div><h4>Ultra-Fast 240kW Output</h4><p>Add 200+ miles of range in under 30 minutes. Perfect for high-traffic locations.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🔄</div>
+          <div><h4>Dual-Gun Simultaneous Charging</h4><p>Two vehicles charge at once — each gun auto-balances power based on demand.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🌐</div>
+          <div><h4>4G + OCPP 1.6 Standard</h4><p>Plug-and-play integration with ChargePoint, Electrify America, and other CPO networks.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🛡️</div>
+          <div><h4>IP54 Outdoor Design</h4><p>Rugged enclosure for highway rest stops, parking structures, and exposed locations.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">📊</div>
+          <div><h4>Revenue-Ready</h4><p>Built-in billing, load management, and white-label CMS for your own charging network.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🔌</div>
+          <div><h4>European Standard Interface</h4><p>CCS2-compatible guns for European EV brands (BMW, VW, Mercedes, etc.)</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Application Scenarios</h2>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feat-icon">🛣️</div>
+          <div><h4>Highway Rest Areas</h4><p>Long-distance travel charging. 120-240kW delivers full charge in 20-40 minutes.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🚚</div>
+          <div><h4>Logistics & Fleet Operations</h4><p>Electric trucks, delivery vans, and buses. High power for big battery packs.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🏭</div>
+          <div><h4>Charging Hub Operators</h4><p>Build your own charging network with multi-unit installations and load balancing.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🅿️</div>
+          <div><h4>Large Parking Structures</h4><p>Major airports, stadiums, and urban transit hubs. Serve hundreds of EVs daily.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE NOTE -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="price-note">
+        <h4>📦 FOB Shenzhen Pricing — Factory Direct</h4>
+        <p>Contact us for volume pricing and full network solutions. MOQ: 1 unit for samples, 3+ units for bulk orders. Lead time: 10-20 days.</p>
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <a href="../contact.html" class="btn-primary">Get a Quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+          <p>Industrial-Grade EV Charging Solutions<br>Shenzhen, China</p>
+        </div>
+        <div class="footer-links">
+          <h4>Products</h4>
+          <a href="ac-7kw.html">AC 7kW Charger</a>
+          <a href="dc-20-40kw.html">DC 20-40kW Charger</a>
+          <a href="dc-80-240kw.html">DC 80-240kW Charger</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="../about.html">About Us</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <p>Email: info@dangel-tech.com</p>
+          <p>WhatsApp: +86 189 8876 4757</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Shenzhen Dangel Technology Limited Company. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

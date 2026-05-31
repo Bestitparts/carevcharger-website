@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC 20-40kW Fast Charger — HH-IVDC Series | DANGEL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../products.html">Products</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <a href="../contact.html" class="nav-cta">Get a Quote</a>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../index.html">Home</a>
+    <a href="../products.html">Products</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+  </div>
+
+  <!-- PRODUCT HERO -->
+  <section class="product-hero section-pad">
+    <div class="container">
+      <div class="product-cat">DC Fast Charger — National Standard</div>
+      <h1>HH-IVDC-20/30/40kW</h1>
+      <p class="lead">High-efficiency DC fast charging stations with 200-1000V wide voltage output. Constant power technology ensures reliable charging for all EV types — from passenger cars to commercial fleets.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="../contact.html" class="btn-primary">Request a Quote</a>
+        <a href="../products.html" class="btn-outline">← Back to Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODEL TABS -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Choose Your Power</h2>
+      <div class="model-tabs">
+        <div class="model-tab active" onclick="switchModel('20kw')">20kW</div>
+        <div class="model-tab" onclick="switchModel('30kw')">30kW</div>
+        <div class="model-tab" onclick="switchModel('40kw')">40kW</div>
+      </div>
+
+      <!-- 20kW -->
+      <div id="20kw" class="model-content">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-20kW/1000V-1T</td></tr>
+          <tr><th>Type</th><td>DC Single-Gun</td></tr>
+          <tr><th>Power Output</th><td>20kW (Constant Power)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>67A</td></tr>
+          <tr><th>Output Interface</th><td>National Standard 9-Pin Gun</td></tr>
+          <tr><th>Display</th><td>7-inch Touchscreen (800×480)</td></tr>
+          <tr><th>Communication</th><td>4G (optional) / OCPP 1.6</td></tr>
+          <tr><th>Cable Length</th><td>5m (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>600×450×200mm</td></tr>
+          <tr><th>Weight</th><td>≤45kg</td></tr>
+        </table>
+      </div>
+
+      <!-- 30kW -->
+      <div id="30kw" class="model-content" style="display:none;">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-30kW/1000V-1T</td></tr>
+          <tr><th>Type</th><td>DC Single-Gun</td></tr>
+          <tr><th>Power Output</th><td>30kW (Constant Power)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>100A</td></tr>
+          <tr><th>Output Interface</th><td>National Standard 9-Pin Gun</td></tr>
+          <tr><th>Display</th><td>7-inch Touchscreen (800×480)</td></tr>
+          <tr><th>Communication</th><td>4G (optional) / OCPP 1.6</td></tr>
+          <tr><th>Cable Length</th><td>5m (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>600×450×200mm</td></tr>
+          <tr><th>Weight</th><td>≤50kg</td></tr>
+        </table>
+      </div>
+
+      <!-- 40kW -->
+      <div id="40kw" class="model-content" style="display:none;">
+        <table class="spec-table">
+          <tr><th>Model</th><td>HH-IVDC-40kW/1000V-1T</td></tr>
+          <tr><th>Type</th><td>DC Single-Gun</td></tr>
+          <tr><th>Power Output</th><td>40kW (Constant Power)</td></tr>
+          <tr><th>Input Voltage</th><td>200-1000V DC</td></tr>
+          <tr><th>Max Current</th><td>133A</td></tr>
+          <tr><th>Output Interface</th><td>National Standard 9-Pin Gun</td></tr>
+          <tr><th>Display</th><td>7-inch Touchscreen (800×480)</td></tr>
+          <tr><th>Communication</th><td>4G (optional) / OCPP 1.6</td></tr>
+          <tr><th>Cable Length</th><td>5m (customizable)</td></tr>
+          <tr><th>Protection</th><td>IP54</td></tr>
+          <tr><th>Operating Temp</th><td>-30°C to +50°C</td></tr>
+          <tr><th>Dimensions</th><td>600×450×200mm</td></tr>
+          <tr><th>Weight</th><td>≤55kg</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section-pad">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Key Features</h2>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feat-icon">⚡</div>
+          <div><h4>200-1000V Wide Voltage</h4><p>Charges all EV types — from 400V passenger cars to 800V commercial vehicles.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🎯</div>
+          <div><h4>Constant Power Output</h4><p>Full power across the entire voltage range. No current derating at high voltage.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🔋</div>
+          <div><h4>Smart Battery Detection</h4><p>Auto-adjusts output based on battery voltage and state of charge.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🌐</div>
+          <div><h4>4G + OCPP 1.6</h4><p>Remote monitoring, OTA updates, and integration with major charge point operators.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🛡️</div>
+          <div><h4>IP54 Protection</h4><p>Outdoor-rated for parking lots, service stations, and public charging areas.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">📊</div>
+          <div><h4>Real-Time Monitoring</h4><p>Track charging sessions, energy consumption, and fault alerts remotely.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:24px;">Application Scenarios</h2>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feat-icon">🛒</div>
+          <div><h4>Shopping Mall & Retail Parking</h4><p>Fast top-up charging while shopping. 20-40kW is perfect for 30-60 minute visits.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🏨</div>
+          <div><h4>Hotels & Resorts</h4><p>Give guests a full charge overnight or a quick top-up during a meal.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🚏</div>
+          <div><h4>Public Parking & City Charging</h4><p>Urban charging networks, municipal parking, and curbside installations.</p></div>
+        </div>
+        <div class="feature-item">
+          <div class="feat-icon">🚗</div>
+          <div><h4>Fleet Charging</h4><p>Delivery vans, ride-hailing vehicles, and commercial fleets. OCPP integration for billing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE NOTE -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="price-note">
+        <h4>📦 FOB Shenzhen Pricing — Factory Direct</h4>
+        <p>Contact us for volume pricing and OEM customization. MOQ: 1 unit for samples, 5+ units for bulk orders. Lead time: 7-15 days.</p>
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <a href="../contact.html" class="btn-primary">Get a Quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">DANGEL<span class="dot">.</span></div>
+          <p>Industrial-Grade EV Charging Solutions<br>Shenzhen, China</p>
+        </div>
+        <div class="footer-links">
+          <h4>Products</h4>
+          <a href="ac-7kw.html">AC 7kW Charger</a>
+          <a href="dc-20-40kw.html">DC 20-40kW Charger</a>
+          <a href="dc-80-240kw.html">DC 80-240kW Charger</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="../about.html">About Us</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <p>Email: info@dangel-tech.com</p>
+          <p>WhatsApp: +86 189 8876 4757</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Shenzhen Dangel Technology Limited Company. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
